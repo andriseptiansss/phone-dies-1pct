@@ -4,17 +4,17 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/andriseptiansss/phone-dies-1pct/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/andriseptiansss/phone-dies-1pct/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-Phone Dies at 1% — one funny line about the moment a phone dies at 1% battery:
+Phone Dies at 1%: One-Line Joke Contest:
 
-> My phone died at 1% halfway through typing 'on my way', so my date waited two hours for a man who was already home asleep.
+> 7:40, phone at 1%, i whispered please at it and typed 'on my way' anyway. died before send. i was still in my towel.
+
+It writes the entry to `/output/entry.txt`.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
-It writes the one-line joke to `/output/entry.txt`.
 
 ---
 
